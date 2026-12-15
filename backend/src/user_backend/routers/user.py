@@ -50,7 +50,7 @@ async def get_users():
 @router.post("/", status_code=status.HTTP_201_CREATED, response_model=int)
 async def create_user(data: CreateUser):
     user = User()
-    user.name = "Broken Name"
+    user.name = data.time
     user.age = data.age
     user.male = data.male
 
